@@ -1,0 +1,7 @@
+{
+  "name": "Standard CI Pipeline",
+  "description": "A base workflow for Node.js/Python projects in El-Mountassir organization.",
+  "iconName": "terminal",
+  "categories": ["Continuous Integration"],
+  "filePatterns": ["package.json", "requirements.txt"]
+}
